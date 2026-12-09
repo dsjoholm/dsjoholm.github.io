@@ -23,6 +23,7 @@ updated: 2026-11-01
 
 ## To watch
 
+- [Pi](https://www.justwatch.com/us/movie/pi) (1998)
 - Big Fish (2003)
 - Drive (2011)
 - Les amants réguliers (2005)
