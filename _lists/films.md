@@ -25,6 +25,7 @@ updated: 2026-11-01
 
 - [Pi](https://www.justwatch.com/us/movie/pi) (1998)
 - Big Fish (2003)
+- Goodbye, New York (1985)
 - Drive (2011)
 - Un monstre à Paris (2011)
 - Les amants réguliers (2005)
